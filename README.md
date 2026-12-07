@@ -2,9 +2,9 @@
 
 A simple and elegant loan EMI (Equated Monthly Installment) calculator built with React and Vite.
 
-https://github.com/amarkharate2/emi-calculator/blob/ac6d9eff73192268331a4548367cba1403a36290/Emi%20Pic1.png
+![image alt](https://github.com/amarkharate2/emi-calculator/blob/ac6d9eff73192268331a4548367cba1403a36290/Emi%20Pic1.png)
 
-https://github.com/amarkharate2/emi-calculator/blob/ac6d9eff73192268331a4548367cba1403a36290/Emi%20Pic2.png
+![image alt](https://github.com/amarkharate2/emi-calculator/blob/ac6d9eff73192268331a4548367cba1403a36290/Emi%20Pic2.png)
 
 ## Features
 
